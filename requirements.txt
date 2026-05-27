@@ -1,0 +1,5 @@
+opencv-python
+numpy
+scikit-learn
+insightface
+onnxruntime-gpu==1.16.3
